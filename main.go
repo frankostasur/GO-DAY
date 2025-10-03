@@ -8,9 +8,11 @@ func main() {
     age := 21
     course := "Computer Science"
 
-
-	fmt.Println( greetings ,"am", name ,"with" ,age ,"years","studying" ,course)
     
+greeting(greetings, name,  course, age )
 
-
+}
+func greeting(greetings, name,  course string, age int){
+	
+	fmt.Println( greetings ,"am", name ,"with" ,age ,"years","studying ", course)
 }
